@@ -17,6 +17,7 @@ Me apasiona desarrollar aplicaciones web modernas, aprender nuevas tecnologías 
 🟢 Backend
 - Node.js
 - Express.js
+- APIs REST
 
 🐘 Base de Datos
 - PostgreSQL
