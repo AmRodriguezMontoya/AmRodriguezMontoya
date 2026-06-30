@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Ana María Rodríguez
 
-<!--
-**AmRodriguezMontoya/AmRodriguezMontoya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer
 
-Here are some ideas to get you started:
+Me apasiona desarrollar aplicaciones web modernas, aprender nuevas tecnologías y construir soluciones que generen impacto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías
+
+💙 Frontend
+- HTML5
+- CSS3
+- JavaScript
+- React
+
+🟢 Backend
+- Node.js
+- Express.js
+
+🐘 Base de Datos
+- PostgreSQL
+- SQL
+
+🛠 Herramientas
+- Git
+- GitHub
+- Postman
+- VS Code
+
+---
+
+## 📌 Actualmente
+
+🌱 Construyendo proyectos Full Stack.
+
+
+---
+
+## 📫 Contacto
+
+📧 anamariarm.016@gmail.com
+
+
+🌎 Portafolio (próximamente)
